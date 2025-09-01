@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Financiamento</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    
+    <body>
+        <header>
+            <h1>
+                Financiamento
+            </h1>
+        </header>
+        <main>
+            <fieldset>
+                <legend>Cálculos</legend>
+
+                <!--Nome do veículo-->
+                <label>Veículo:</label>
+                <input type="text" placeholder="Digite o nome do veículo">
+            <br><br>
+
+            <!--Valor do veículo-->
+            <label>Valor:</label>
+                <input id="valor" type="text" placeholder="Digite o valor do veículo">
+            <br><br>
+
+            <!--Valor de entrada do veículo-->
+            <label>Entrada:</label>
+                <input id="entrada" type="text" placeholder="Digite o valor de entrada do veículo">
+            <br><br>
+            
+            <!--Valor a pagar-->
+            <label>Total a pagar:</label>
+                <input id="valorapagar" type="text">
+            <br><br>
+
+            <!--Tipos de Financiamento-->
+            <label>Financiamento</label>
+            <select id="select">
+                <option value="1x">A vista</option>
+                <option value="12x">12x</option>
+                <option value="24x">24x</option>
+                <option value="48x">48x</option>
+            </select>
+            <br><br>
+            <!--Calculos-->
+            <div class="button">
+                <button onclick="calcular()">Calcular</button>
+                <button onclick="limpar()">Limpar</button>
+            </div>
+
+            </fieldset>
+
+        </main>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>

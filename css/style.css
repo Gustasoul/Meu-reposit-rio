@@ -1,0 +1,78 @@
+.logo{
+    background-color: black;
+    color: white;
+    padding: 20px 1px 20px 20px;
+    border-radius: 15px;
+}
+.img-logo{
+    width: 50px;
+}
+.texto-financiamento{
+    color: gold;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 70px;
+    margin-top: -45px;
+}
+.menu a{
+    color: aqua;
+    text-decoration: none;
+}
+.menu{
+    margin-left: 320px;
+    margin-top: -60px;
+    font-size: 18px;
+    word-spacing: 10px;
+}
+.menu a:hover{
+    background-color: rgb(255, 233, 105);
+    padding: 10px;
+    color: black;
+    border-radius: 10px;
+}
+.hr-logo{
+    border: solid goldenrod 1px;
+}
+
+.container{
+    display: flex;
+    gap: 5px;
+}
+.borda{
+    border-radius: 5px;
+    background-color: rgb(228, 228, 228);
+    width: 710px;
+    height: 350px;
+    margin-top: 10px;
+    margin-left: 5px;
+    text-align: center;
+    padding-top: 20px;
+}
+.fig-carros{
+    width: 300px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+legend{
+    font-size: 20px;
+    background: linear-gradient(to bottom, white, yellow );
+    border-radius: 10px;
+}
+
+fieldset{
+    height: 300px;
+    border-radius: 20px;
+    border-color: yellow;
+}
+input{
+    margin-left: 20px;
+}
+.button{
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: aliceblue;
+    height: 50px;
+    text-align: center;
+}
